@@ -1,4 +1,3 @@
-# About-Me
 ### // CLASSIFIED: DEVELOPER PROFILE
 # 👨‍💻 Yuvraj Malik
 
@@ -10,7 +9,7 @@
 
 ### 🚀 High-Priority Deployments
 
-#### 🛡️ [MilIntelX](https://github.com/your-username/repo-link) | *Defense AI on WhatsApp*
+#### 🛡️ [MilIntelX](https://wa.me/ais/1090363025992447?s=5) | *Defense AI on WhatsApp*
 **"Global Defense Updates. Right in your pocket."**
 I developed a custom AI agent integrated directly into **WhatsApp**. 
 *   **Mission:** Delivers real-time, summarized global defense news, strategic military updates, and geopolitical intel.
@@ -27,13 +26,10 @@ I developed a custom AI agent integrated directly into **WhatsApp**.
 ---
 
 ### 📡 Comm Channels
-*   **GitHub:** [@your-username](https://github.com/your-username)
-*   **Email:** your-email@example.com
-*   **LinkedIn:** [Your Profile](https://linkedin.com/in/your-profile)
+*   **GitHub:** [@Dev-yuvrajmalik](https://github.com/dev-yuvrajmalik)
+*   **Email:** yuvimalik.5.work@gmail.com
+*   **LinkedIn:** (https://linkedin.com/in/your-profile)
 
 <!--
 **"NO SYSTEM IS SAFE. EXCEPT MINE."**
 -->
-Replace your-email and LinkedIn links.
-
-If you have a repository for MilIntelX, link to it. If the code is private, you can just link to a demo video or leave the title unlinked.
