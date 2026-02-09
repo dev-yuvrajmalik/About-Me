@@ -21,15 +21,12 @@ I developed a custom AI agent integrated directly into **WhatsApp**.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![AI Understanding](https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 
 ---
 
 ### 📡 Comm Channels
 *   **GitHub:** [@dev-yuvrajmalik](https://github.com/dev-yuvrajmalik)
 *   **Email:** yuvimalik.5.work@gmail.com
-*   
-
 <!--
 **"NO SYSTEM IS SAFE. EXCEPT MINE."**
 -->
